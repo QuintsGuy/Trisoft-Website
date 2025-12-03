@@ -6,7 +6,7 @@ import { HeaderDialogComponent } from '../header-dialog/header-dialog.component'
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [RouterLink, RouterLinkActive, MatDialogModule, HeaderDialogComponent],
+  imports: [RouterLink, RouterLinkActive, MatDialogModule],
   templateUrl: './header.component.html',
   styleUrl: './header.component.css'
 })
@@ -16,7 +16,7 @@ export class HeaderComponent {
   openDialog(): void {
     const dialogRef = this.dialog.open(HeaderDialogComponent, {
       width: '500px',
-      height: '620px',
+      height: '659px',
       disableClose: false,
       hasBackdrop: true,
       backdropClass: 'custom-backdrop-class',
